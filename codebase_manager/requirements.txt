@@ -1,0 +1,8 @@
+# Core (no external dependencies)
+# The base functionality works without any installs
+
+# Optional: For semantic search with BAAI BGE embeddings
+sentence-transformers>=2.2.0
+
+# Optional: For GPU acceleration (if available)
+# torch>=2.0.0

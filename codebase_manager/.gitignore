@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# State files (project-specific, regenerated)
+state/repo_map.json
+state/dependency_graph.json
+state/trajectories.jsonl
+state/trajectories.npy
+state/trajectories.idx.json
+state/gcc_state.json
+state/snapshots/
+state/memory/
+
+# Keep the state folder structure
+!state/.gitkeep
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
